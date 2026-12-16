@@ -8,7 +8,7 @@ let myBall;
 let totalBounces = 0;
 
 async function setup() {
-  createCanvas(windowWidth, windowHeight);
+  createCanvas(windowWidth, winowHeight);
   myBall = new Ball;
   textSize(30);
   textAlign(CENTER.CENTER);
